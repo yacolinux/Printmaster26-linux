@@ -1,5 +1,13 @@
 # Printmaster26-linux
 
+![Printmaster26-linux — Sign / Poster Studio](docs/screenshots/ui_sign.png)
+
+| Menú Principal (CGA) | Estudio de Banners |
+| :---: | :---: |
+| ![Menú Principal](docs/screenshots/ui_menu.png) | ![Banner Studio](docs/screenshots/ui_banner.png) |
+| **Calendarios Mensuales** | **Editor de Gráficos (88×52)** |
+| ![Calendar Studio](docs/screenshots/ui_calendar.png) | ![Graphic Editor](docs/screenshots/ui_editor.png) |
+
 Réplica visual retro de la clásica aplicación **PrintMaster** (Unison World, 1985–1989) diseñada para ejecutarse de forma nativa en **Linux** dentro de una ventana **Wayland** (con respaldo automático a X11) usando **Python 3 + Qt6 (PyQt6)**.
 
 En lugar de imprimir en papel continuo de matriz de puntos, genera salidas digitales nítidas en **imágenes PNG** (incluidos **banners panorámicos largos**) y **documentos PDF** (`Letter` / `A4`, pliegos plegables y banners multipágina en mosaico).
