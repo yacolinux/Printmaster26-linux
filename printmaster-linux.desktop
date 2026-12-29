@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=PrintMaster-Linux
+Comment=Retro visual replica of classic PrintMaster (1985) with PNG & PDF export
+Exec=/home/antigravity/Printmaster-Linux/run.sh
+Terminal=false
+Categories=Graphics;Office;Publishing;
+Keywords=printmaster;retro;banner;greeting card;poster;calendar;pdf;
+StartupWMClass=printmaster-linux

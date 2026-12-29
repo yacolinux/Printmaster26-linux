@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+build/
+*.spec
+settings.json
+exports/
+user_graphics/
+tests/screenshots/
